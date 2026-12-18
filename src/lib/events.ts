@@ -1,6 +1,6 @@
-import essentialsDrive from "@/assets/essentials-drive.jpg.asset.json";
-import soupCommunity from "@/assets/soup-drive-community.jpg.asset.json";
-import soupTeam from "@/assets/soup-drive-team.jpg.asset.json";
+import essentialsDrive from "@/assets/essentials-drive.jpg";
+import soupCommunity from "@/assets/soup-drive-community.jpg";
+import soupTeam from "@/assets/soup-drive-team.jpg";
 
 export type FoundationEvent = {
   slug: string;
@@ -21,10 +21,10 @@ export const foundationEvents: FoundationEvent[] = [
     dateLabel: "26 September 2026",
     description:
       "The foundation collected sanitary pads and clothes from generous donors and distributed them to people in the community.",
-    coverImage: essentialsDrive.url,
+    coverImage: essentialsDrive,
     coverAlt: "Community members with donated clothes and sanitary essentials",
     gallery: [
-      { src: essentialsDrive.url, alt: "Donated clothes and sanitary essentials collected for the community" },
+      { src: essentialsDrive, alt: "Donated clothes and sanitary essentials collected for the community" },
     ],
   },
   {
@@ -34,11 +34,11 @@ export const foundationEvents: FoundationEvent[] = [
     dateLabel: "7 June 2025",
     description:
       "The foundation cooked food and distributed it to the homeless in the community.",
-    coverImage: soupCommunity.url,
+    coverImage: soupCommunity,
     coverAlt: "Foundation volunteers serving food at the Soup Drive",
     gallery: [
-      { src: soupCommunity.url, alt: "Volunteers serving food at the Soup Drive" },
-      { src: soupTeam.url, alt: "The foundation team preparing and sharing meals" },
+      { src: soupCommunity, alt: "Volunteers serving food at the Soup Drive" },
+      { src: soupTeam, alt: "The foundation team preparing and sharing meals" },
     ],
   },
 ];

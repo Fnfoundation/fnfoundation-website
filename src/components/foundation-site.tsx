@@ -21,11 +21,11 @@ import {
   Users,
   X,
 } from "lucide-react";
-import foundationLogo from "@/assets/fn-foundation-logo.jpg.asset.json";
-import foundersPhoto from "@/assets/fn-founders.jpg.asset.json";
-import essentialsDrive from "@/assets/essentials-drive.jpg.asset.json";
-import soupDrive from "@/assets/soup-drive-community.jpg.asset.json";
-import communityAidVolunteers from "@/assets/community-aid-volunteers.png.asset.json";
+import foundationLogo from "@/assets/fn-foundation-logo.jpg";
+import foundersPhoto from "@/assets/fn-founders.jpg";
+import essentialsDrive from "@/assets/essentials-drive.jpg";
+import soupDrive from "@/assets/soup-drive-community.jpg";
+import communityAidVolunteers from "@/assets/community-aid-volunteers.png";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -116,7 +116,7 @@ function SiteNavigation() {
     <header className={`site-header ${scrolled ? "site-header--scrolled" : "site-header--top"}`}>
       <div className="nav-inner page-container">
         <Link to="/" className="brand-lockup" aria-label="F&N Foundation home">
-          <img className="brand-logo" src={foundationLogo.url} alt="F&N Foundation logo" width="52" height="52" />
+          <img className="brand-logo" src={foundationLogo} alt="F&N Foundation logo" width="52" height="52" />
           <span className="brand-name">F&N Foundation</span>
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -246,7 +246,7 @@ function ContactForm() {
 }
 
 export function FoundationSite() {
-  const heroImage = communityAidVolunteers.url;
+  const heroImage = communityAidVolunteers;
   return (
     <main className="foundation-site">
       <SiteNavigation />
@@ -339,7 +339,7 @@ export function FoundationSite() {
       <section id="founders" className="founders-section section-pad" aria-labelledby="founders-title">
         <div className="page-container founders-layout">
           <Reveal className="founders-image-wrap">
-            <img src={foundersPhoto.url} alt="The two founders of F&N Foundation" loading="lazy" />
+            <img src={foundersPhoto} alt="The two founders of F&N Foundation" loading="lazy" />
             <span className="founders-image-note">The people behind the purpose</span>
           </Reveal>
           <Reveal className="founders-copy" delay={0.08}>
@@ -424,7 +424,7 @@ export function FoundationSite() {
         <div className="page-container">
           <div className="footer-main">
             <div className="footer-brand">
-              <a href="#home" className="footer-brand-lockup"><img src={foundationLogo.url} alt="F&N Foundation logo" width="56" height="56" /><span>F&amp;N Foundation</span></a>
+              <a href="#home" className="footer-brand-lockup"><img src={foundationLogo} alt="F&N Foundation logo" width="56" height="56" /><span>F&amp;N Foundation</span></a>
               <p>Charity begins in the heart.</p>
             </div>
             <div className="footer-links"><span>EXPLORE</span><div>{navigation.slice(0, 5).map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}</div></div>
